@@ -1,0 +1,35 @@
+How can I change the size of the droplets in the droplet coalescence example?
+If I change the droplet diameter, do I also need to regenerate any of the earlier configurations?
+Why can loading the checkpoint for the final droplet scenario require a very large amount of memory?
+How do I stop an ls1-MarDyn simulation after a specified wall-clock time even if all simulation steps have not finished?
+Where should I look for examples of all available ls1-MarDyn input-file options?
+What do I have to change in the XML configuration to use AutoPas instead of the standard data structure?
+What happens if I select AutoPas but provide no additional AutoPas configuration options?
+Which output format and plugin should I use if I want to visualize the simulation with MegaMol and potentially reuse the output for a restart?
+How can I run an ls1-MarDyn example with two MPI processes for only ten simulation steps?
+What is the basic command syntax for starting an ls1-MarDyn simulation with an input file?
+How can I display the available command-line options of ls1-MarDyn?
+Can the wall-clock time limit be specified inside the XML configuration instead of on the command line?
+Where can I find example XML configuration files for ls1-MarDyn?
+Where can I find detailed documentation for individual XML configuration options?
+Which file provides a broad overview of the available ls1-MarDyn input options?
+How can I build the ls1-MarDyn Doxygen documentation locally?
+How do I enable AutoPas when building ls1-MarDyn?
+Where can I find an example configuration containing the available AutoPas options?
+Are there any interaction-model limitations when using AutoPas with ls1-MarDyn?
+Which programs can I use to visualize ls1-MarDyn simulations?
+Which plugin writes the older MegaMol MMPLD file format?
+Where can I find detailed documentation for visualizing ls1-MarDyn results with MegaMol?
+Where can I find information about visualizing ls1-MarDyn results with ParaView?
+Which C++ language standard is required to compile ls1-MarDyn?
+Which MPI version is required by ls1-MarDyn?
+How can I configure an ls1-MarDyn build with MPI enabled using CMake?
+How can I list all available CMake configuration options for ls1-MarDyn?
+Where is the MarDyn executable located after a successful CMake build?
+Which optional dependency do I need if I want ls1-MarDyn to read and write ADIOS2 files?
+Which dependency is required for creating VTK output files?
+What do I need to enable if I want to use AutoPas as an alternative particle container?
+How can I speed up the compilation process when building ls1-MarDyn?
+Is there a list of all dependencies avialable of ls1-mardyn?
+Is there alread a docker container/images with the dependencies?
+How can I enable paralization setting?
