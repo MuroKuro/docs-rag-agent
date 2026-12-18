@@ -109,6 +109,11 @@ def run_benchmark(
         )
 
         print(
+            "Subcategory:",
+            item["subcategory"]
+        )
+
+        print(
             "Difficulty:",
             item["difficulty"]
         )
