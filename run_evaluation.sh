@@ -21,8 +21,8 @@ else
     python_bin=python
 fi
 
-# Both evaluation runners import answer_quality.py themselves.
-# With no arguments, use the workbook and sheet configured in evaluate_excel.py.
+# Both evaluation runners import Answer_quality.py themselves.
+# With no arguments, use the workbook and sheet configured in Evaluate_excel.py.
 if [[ $# -eq 0 ]]; then
     exec "$python_bin" -u evaluate_excel.py
 fi

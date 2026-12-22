@@ -1,13 +1,11 @@
 import Retrieval
 import SimpleMistralBuild
-
+import Evaluate_excel
 #import csv
 
 from openpyxl import load_workbook
 
-def load_questions(
-        file_path: str
-) -> list[dict]:
+def load_questions(file_path: str) -> list[dict]:
 
     workbook = load_workbook(
         file_path,
@@ -47,32 +45,7 @@ def load_questions(
 
     return questions
 
-# def load_questions(
-#         file_path: str
-# ) -> list[dict]:
-#
-#     questions = []
-#
-#     with open(
-#         file_path,
-#         "r",
-#         encoding="utf-8",
-#         newline=""
-#     ) as file:
-#
-#         reader = csv.DictReader(file)
-#
-#         for row in reader:
-#             questions.append(row)
-#
-#     return questions
-
-
-
-def run_benchmark(
-        vector_store,
-        file_path: str
-):
+def run_benchmark(vector_store, file_path: str):
 
     questions = load_questions(
         file_path
@@ -83,12 +56,10 @@ def run_benchmark(
         f"Benchmark-Fragen geladen."
     )
 
-    for number, item in enumerate(
-        questions,
-        start=1
-    ):
+    for number, item in enumerate(questions,start=1):
 
         question = item["question_en"]
+        expectet = item["expected_output"]
 
         print()
         print("=" * 80)
@@ -151,6 +122,13 @@ def run_benchmark(
         print("=" * 80)
 
         print(answer)
+
+        # Run evaluation
+        Evaluate_excel.run_evaluation(question,expectet, results, answer)
+
+
+
+
 
 
     print()

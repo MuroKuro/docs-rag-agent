@@ -60,11 +60,7 @@ Content:
     return context
 
 
-def answer_question_with_rag(
-        question: str,
-        results,
-        model: str = "mistral"
-) -> str:
+def answer_question_with_rag(question: str, results, model: str = "mistral") -> str:
     """
     Übergibt die ursprüngliche Frage zusammen
     mit den durch Retrieval gefundenen Chunks

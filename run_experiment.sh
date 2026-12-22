@@ -1,6 +1,11 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# DeepEval timeout and retry configuration
+export DEEPEVAL_PER_ATTEMPT_TIMEOUT_SECONDS_OVERRIDE=360
+export DEEPEVAL_PER_TASK_TIMEOUT_SECONDS_OVERRIDE=420
+export DEEPEVAL_RETRY_MAX_ATTEMPTS=1
+
 # Resolve imports and Excel paths relative to this project.
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 
