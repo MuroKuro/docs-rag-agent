@@ -17,6 +17,9 @@ fi
 
 source ../venv/bin/activate
 
+# Ensure the existing venv uses Python 3.13.
+python -c "import sys; assert sys.version_info[:2] == (3, 13), 'Python 3.13 required'"
+
 python -m pip install --no-cache-dir -r requirements.in
 python -m pip check
 python -m playwright install chromium
