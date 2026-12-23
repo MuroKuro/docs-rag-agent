@@ -1,0 +1,24 @@
+# Evaluation and synthetic test data
+deepeval
+
+# Web crawling and PDF processing
+crawl4ai[pdf]
+pypdf
+
+# RAG, chunking and vector storage
+langchain-core
+langchain-text-splitters
+
+# LLMs and embeddings
+langchain-ollama
+langchain-mistralai
+ollama
+
+# Excel and Word processing
+pandas
+openpyxl
+python-docx
+
+# HTTP requests
+requests
+

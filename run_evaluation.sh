@@ -24,7 +24,7 @@ fi
 # Both evaluation runners import Answer_quality.py themselves.
 # With no arguments, use the workbook and sheet configured in Evaluate_excel.py.
 if [[ $# -eq 0 ]]; then
-    exec "$python_bin" -u evaluate_excel.py
+    exec "$python_bin" -u Evaluate_excel.py
 fi
 
 # Optional four-sheet workflow: bash run_evaluation.sh answers.xlsx [output_dir]
